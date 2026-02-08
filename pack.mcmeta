@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "supported_formats": [18, 64],
+    "min_format": 18,
+    "max_format": 99,
+    "description": "Temple Of Ashes Resource Pack 1.21.11 by Ermisninja27"
+  }
+}
